@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|c:\\users\\fellu\\onedrive\\\u00E1rea de trabalho\\cursos, certificados e apostilas\\nice projs\\apitasksdapper\\apitasksdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|solutionrelative:apitasksdapper\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|c:\\users\\fellu\\onedrive\\\u00E1rea de trabalho\\cursos, certificados e apostilas\\nice projs\\apitasksdapper\\apitasksdapper\\endpoints\\tarefasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|solutionrelative:apitasksdapper\\endpoints\\tarefasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|c:\\users\\fellu\\onedrive\\\u00E1rea de trabalho\\cursos, certificados e apostilas\\nice projs\\apitasksdapper\\apitasksdapper\\extentions\\servicecollectionsextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CE9D856-890C-4D44-BBC7-33EA0C606211}|APITasksDapper\\APITasksDapper.csproj|solutionrelative:apitasksdapper\\extentions\\servicecollectionsextentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 21,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceCollectionsExtentions.cs",
+              "DocumentMoniker": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\Extentions\\ServiceCollectionsExtentions.cs",
+              "RelativeDocumentMoniker": "APITasksDapper\\Extentions\\ServiceCollectionsExtentions.cs",
+              "ToolTip": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\Extentions\\ServiceCollectionsExtentions.cs",
+              "RelativeToolTip": "APITasksDapper\\Extentions\\ServiceCollectionsExtentions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T21:23:00.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TarefasEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\EndPoints\\TarefasEndpoints.cs",
+              "RelativeDocumentMoniker": "APITasksDapper\\EndPoints\\TarefasEndpoints.cs",
+              "ToolTip": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\EndPoints\\TarefasEndpoints.cs",
+              "RelativeToolTip": "APITasksDapper\\EndPoints\\TarefasEndpoints.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAQwAcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T21:16:50.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\Program.cs",
+              "RelativeDocumentMoniker": "APITasksDapper\\Program.cs",
+              "ToolTip": "C:\\Users\\fellu\\OneDrive\\\u00C1rea de Trabalho\\cursos, certificados e apostilas\\nice projs\\APITasksDapper\\APITasksDapper\\Program.cs",
+              "RelativeToolTip": "APITasksDapper\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T20:53:39.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
